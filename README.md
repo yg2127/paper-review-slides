@@ -1,8 +1,8 @@
-# Lab Seminar Presentations — Heart Lab (2025.06 – 2025.10)
+# Paper Review Slides (2025)
 
-Paper reviews and presentations I delivered during my undergraduate research internship at **Heart Lab, Sejong University** (Multimodal Affective Computing).
+Slides from paper reviews I presented in 2025 — both as **Heart Lab, Sejong University** seminar talks (during my undergraduate research internship) and as independent self-study reviews.
 
-The papers were chosen to build foundations for our lab's work on **driver behavior understanding from skeleton sequences** (ST-GCN backbone), and to explore broader topics in **multimodal representation learning** and **self-supervised learning**.
+The papers build foundations relevant to my work on **driver behavior understanding from skeleton sequences** (ST-GCN backbone), and span broader topics in **multimodal representation learning**, **self-supervised learning**, and **tabular in-context learning**.
 
 ## Slides
 
