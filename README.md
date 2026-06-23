@@ -6,13 +6,14 @@ The papers were chosen to build foundations for our lab's work on **driver behav
 
 ## Slides
 
-| # | Topic | Paper | Slides |
-|---|---|---|---|
-| 1 | Graph Neural Networks | *Semi-Supervised Classification with Graph Convolutional Networks* — Kipf & Welling, ICLR 2017 | [slides/01_GCN.pdf](slides/01_GCN.pdf) |
-| 2 | Multimodal Learning | *Learning Transferable Visual Models From Natural Language Supervision (CLIP)* — Radford et al., ICML 2021 | [slides/02_CLIP.pdf](slides/02_CLIP.pdf) |
-| 3 | Self-Supervised Learning | *Bootstrap Your Own Latent (BYOL)* — Grill et al., NeurIPS 2020 | [slides/03_BYOL.pdf](slides/03_BYOL.pdf) |
-| 4 | Deep CV Foundations | *Deep Residual Learning for Image Recognition (ResNet)* — He et al., CVPR 2016 | [slides/04_ResNet.pdf](slides/04_ResNet.pdf) |
-| 5 | Classical ML | Support Vector Machines (SVM) — fundamentals | [slides/05_SVM.pdf](slides/05_SVM.pdf) |
+| #   | Topic                         | Paper                                                                                                              | Slides                         |
+| --- | ----------------------------- | ------------------------------------------------------------------------------------------------------------------ | ------------------------------ |
+| 1   | Classical ML                  | Support Vector Machines (SVM) — fundamentals                                                                       | [01_SVM.pdf](01_SVM.pdf)       |
+| 2   | Deep CV Foundations           | _Deep Residual Learning for Image Recognition (ResNet)_ — He et al., CVPR 2016                                     | [02_ResNET.pdf](02_ResNET.pdf) |
+| 3   | Graph Neural Networks         | _Semi-Supervised Classification with Graph Convolutional Networks_ — Kipf & Welling, ICLR 2017                     | [03_GCN.pdf](03_GCN.pdf)       |
+| 4   | Self-Supervised Learning      | _Bootstrap Your Own Latent (BYOL)_ — Grill et al., NeurIPS 2020                                                    | [04_BYOL.pdf](04_BYOL.pdf)     |
+| 5   | Multimodal Learning           | _Learning Transferable Visual Models From Natural Language Supervision (CLIP)_ — Radford et al., ICML 2021         | [05_CLIP.pdf](05_CLIP.pdf)     |
+| 6   | Tabular / In-Context Learning | _TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second_ — Hollmann et al., ICLR 2023 | [06_TabPFN.pdf](06_TabPFN.pdf) |
 
 ## Notes
 
