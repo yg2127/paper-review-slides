@@ -1,6 +1,6 @@
-# Paper Review Slides (2025)
+# Paper Review Slides
 
-Slides from paper reviews I presented in 2025 — both as **Heart Lab, Sejong University** seminar talks (during my undergraduate research internship) and as independent self-study reviews.
+Slides from paper reviews I presented — both as **Heart Lab, Sejong University** seminar talks (during my undergraduate research internship) and as independent self-study reviews.
 
 The papers build foundations relevant to my work on **driver behavior understanding from skeleton sequences** (ST-GCN backbone), and span broader topics in **multimodal representation learning**, **self-supervised learning**, and **tabular in-context learning**.
 
@@ -13,7 +13,8 @@ The papers build foundations relevant to my work on **driver behavior understand
 | 3   | Graph Neural Networks         | _Semi-Supervised Classification with Graph Convolutional Networks_ — Kipf & Welling, ICLR 2017                     | [03_GCN.pdf](03_GCN.pdf)       |
 | 4   | Self-Supervised Learning      | _Bootstrap Your Own Latent (BYOL)_ — Grill et al., NeurIPS 2020                                                    | [04_BYOL.pdf](04_BYOL.pdf)     |
 | 5   | Multimodal Learning           | _Learning Transferable Visual Models From Natural Language Supervision (CLIP)_ — Radford et al., ICML 2021         | [05_CLIP.pdf](05_CLIP.pdf)     |
-| 6   | Tabular / In-Context Learning | _TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second_ — Hollmann et al., ICLR 2023 | [06_TabPFN.pdf](06_TabPFN.pdf) |
+| 6   | Tabular / In-Context Learning | _TabPFN: A Transformer That Solves Small Tabular Classification Problems in a Second_ — Hollmann et al., ICLR 2023 (presented June 2026) | [06_TabPFN.pdf](06_TabPFN.pdf) |
+| 7   | Skeleton-based Action Recognition | _Revealing Key Details to See Differences: A Novel Prototypical Perspective for Skeleton-based Action Recognition_ — Liu et al., CVPR 2025 | [PDF](ProtoGCN%20Seminar%20%EC%B5%9C%EC%A2%85%EB%B3%B8.pdf) · [PPTX](ProtoGCN%20Seminar%20%EC%B5%9C%EC%A2%85%EB%B3%B8.pptx) |
 
 ## Notes
 
